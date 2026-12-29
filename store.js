@@ -28,9 +28,7 @@
       poor: {
         emoji: '🌱',
         title: '{name}, Haan Laude Tu sach me gareeb hai madarchod',
-        text: '{name}, Hey, itne madarchod baan gaye ho ki ab tumhe kitna samjhaun, behenchod? Sun le, mere randi ke bete — tumhara baap yahin khada hai, MC. Aasha hai dobara apni gand nahi maroge. Aur haan, madarchod, tu sach me gareeb hai, laude — mujhe maat bata, mere bete. harami ke aulaad.
-
-'
+        text: '{name}, Hey, itne madarchod baan gaye ho ki ab tumhe kitna samjhaun, behenchod? Sun le, mere randi ke bete — tumhara baap yahin khada hai, MC. Aasha hai dobara apni gand nahi maroge. Aur haan, madarchod, tu sach me gareeb hai, laude — mujhe maat bata, mere bete. harami ke aulaad.\n\n'
       }
     },
     submissions: [],
